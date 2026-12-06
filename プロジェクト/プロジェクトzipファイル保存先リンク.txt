@@ -1,0 +1,3 @@
+以下のリンクの先にあるzipファイルにプロジェクトファイルが入っています。
+諸事情によりプロジェクト部分だけリポジトリに乗せられなかったので、こちらからzipファイルをダウンロードして解凍してください。
+https://drive.google.com/file/d/1cVOakzxc8eJZuAip3pJR4DPC621_dT1a/view?usp=sharing
